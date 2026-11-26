@@ -115,7 +115,8 @@
         "meta3": "6 weeks",
         "price": "Identity and packaging",
         "tag": "Branding",
-        "desc": "A full identity for a coffee roaster, from the name on the bag to the sign above the door."
+        "desc": "A full identity for a coffee roaster, from the name on the bag to the sign above the door.",
+        "image": "https://images.pexels.com/photos/39190477/pexels-photo-39190477/free-photo-of-creative-team-collaborating-on-color-palette.jpeg?cs=tinysrgb&dpr=1&w=500"
       },
       {
         "id": "c2",
@@ -128,7 +129,8 @@
         "meta3": "10 weeks",
         "price": "Design and build",
         "tag": "Web",
-        "desc": "A bookstore website that feels like browsing the shelves, with an online store that sells every day."
+        "desc": "A bookstore website that feels like browsing the shelves, with an online store that sells every day.",
+        "image": "https://images.pexels.com/photos/7971531/pexels-photo-7971531.jpeg?cs=tinysrgb&dpr=1&w=500"
       },
       {
         "id": "c3",
@@ -141,7 +143,8 @@
         "meta3": "12 weeks",
         "price": "Strategy and launch",
         "tag": "Strategy",
-        "desc": "A relaunch for a foods brand, with a new story, a new shelf presence and a launch campaign."
+        "desc": "A relaunch for a foods brand, with a new story, a new shelf presence and a launch campaign.",
+        "image": "https://images.pexels.com/photos/7675029/pexels-photo-7675029.jpeg?cs=tinysrgb&dpr=1&w=500"
       },
       {
         "id": "c4",
@@ -154,7 +157,8 @@
         "meta3": "8 weeks",
         "price": "Identity and signage",
         "tag": "Branding",
-        "desc": "An identity for a fitness club group, built to work on a phone screen and on a building facade."
+        "desc": "An identity for a fitness club group, built to work on a phone screen and on a building facade.",
+        "image": "https://images.pexels.com/photos/2582933/pexels-photo-2582933.jpeg?cs=tinysrgb&dpr=1&w=500"
       },
       {
         "id": "c5",
@@ -167,7 +171,8 @@
         "meta3": "14 weeks",
         "price": "Design and build",
         "tag": "Web",
-        "desc": "A legal services platform that turns long forms into short, calm steps for clients."
+        "desc": "A legal services platform that turns long forms into short, calm steps for clients.",
+        "image": "https://images.pexels.com/photos/16307279/pexels-photo-16307279/free-photo-of-pen-and-electronics-accessory.jpeg?cs=tinysrgb&dpr=1&w=500"
       },
       {
         "id": "c6",
@@ -180,7 +185,8 @@
         "meta3": "9 weeks",
         "price": "Campaign",
         "tag": "Strategy",
-        "desc": "A seasonal campaign for a travel company, with stories from guides and a booking flow that stays simple."
+        "desc": "A seasonal campaign for a travel company, with stories from guides and a booking flow that stays simple.",
+        "image": "https://images.pexels.com/photos/4348298/pexels-photo-4348298.jpeg?cs=tinysrgb&dpr=1&w=500"
       }
     ]
   },
