@@ -1,426 +1,145 @@
 {
-  "metaTitle": "Brightworks Studio | Creative agency",
-  "metaDescription": "Brightworks is a creative agency for branding, design, development and strategy. See the portfolio and start a project.",
+  "meta": {
+    "title": "Brightworks Studio | Creative agency, Cairo",
+    "description": "Brightworks is a creative agency in Cairo: brand identity, campaigns and digital design for companies that need to be remembered."
+  },
   "brand": "Brightworks",
-  "brandIcon": "sparkle",
+  "brandMark": "BW/",
+  "brandSub": "Creative agency",
   "nav": {
-    "language": "Language",
+    "skip": "Skip to content",
     "menu": "Menu",
-    "cta": "Start a project",
-    "links": [
-      {
-        "id": "collection",
-        "label": "Work"
-      },
-      {
-        "id": "benefits",
-        "label": "Why us"
-      },
-      {
-        "id": "how",
-        "label": "How it works"
-      },
-      {
-        "id": "people",
-        "label": "Team"
-      },
-      {
-        "id": "pricing",
-        "label": "Packages"
-      },
-      {
-        "id": "faq",
-        "label": "Questions"
-      }
-    ]
+    "close": "Close",
+    "language": "Language",
+    "work": "Work",
+    "services": "Services",
+    "studio": "Studio",
+    "contact": "Contact",
+    "cta": "Start a project"
   },
   "hero": {
-    "eyebrow": "Creative agency, Cairo",
-    "title": "Brands people",
-    "titleAccent": "remember, made here",
-    "sub": "We build brands, websites and campaigns that are clear, honest and easy to use, for teams who want work they can be proud of.",
-    "cta": "Start a project",
-    "secondary": "See our work",
-    "proof": "Every project ships with a senior team, a written plan and a launch date we keep.",
-    "alt": "Bold abstract illustration of coloured shapes, a pen nib and text lines"
-  },
-  "benefits": {
-    "eyebrow": "Why Brightworks",
-    "title": "Creative work that does a job",
-    "items": [
-      {
-        "icon": "sparkle",
-        "title": "Strategy before pixels",
-        "body": "We agree what the work must do, for whom, before anyone opens a design tool."
-      },
-      {
-        "icon": "pencil",
-        "title": "Design and build together",
-        "body": "Designers and developers sit in one team, so what we draw is what we ship."
-      },
-      {
-        "icon": "users",
-        "title": "A senior team",
-        "body": "The people in the first meeting are the people who do the work, every week."
-      },
-      {
-        "icon": "calendar",
-        "title": "Dates we keep",
-        "body": "A written plan with review dates, a launch date and a weekly note on progress."
-      }
+    "kicker": "Cairo · creative agency · est. 2017",
+    "l1": "We make",
+    "l2": "brands that",
+    "l3": "shout politely.",
+    "lead": "Brand identity, campaigns and digital design for companies that are tired of looking like everyone else. Small team, senior hands, no account managers between you and the work.",
+    "cta": "See the work",
+    "secondary": "Start a project",
+    "note": "Currently booking projects for Q2 2026.",
+    "stats": [
+      { "v": "64", "l": "Brands launched" },
+      { "v": "9", "l": "People in the studio" },
+      { "v": "3", "l": "Awards, if that matters" }
     ]
   },
-  "tagline": "Good creative work is not decoration. It is a clear idea, said simply, in a shape people recognise the second time they see it.",
-  "how": {
-    "eyebrow": "How it works",
-    "title": "From first call to launch day",
-    "steps": [
-      {
-        "title": "A working session",
-        "body": "We meet for ninety minutes, agree the goal, the audience and what success looks like."
-      },
-      {
-        "title": "Design in the open",
-        "body": "You see real work every week, comment on it, and watch it change in front of you."
-      },
-      {
-        "title": "Launch and learn",
-        "body": "We launch, watch how people use it, and fix the rough edges in the first month."
-      }
+  "ticker": ["Brand identity", "Campaigns", "Packaging", "Digital product", "Art direction", "Motion"],
+  "work": {
+    "label": "Selected work",
+    "title": "Four things we are proud of.",
+    "note": "2022 — 2025",
+    "items": [
+      { "title": "Zahra Coffee", "client": "Zahra", "type": "Brand identity, packaging", "year": "2025", "blurb": "A Cairo roastery with nine blends and no system. We built a name-first identity, a stamp that survives a brown bag, and shelf presence in three weeks.", "tags": ["Identity", "Packaging", "Retail"], "img": "/photos/w1.jpg", "alt": "Design workspace with colour books and keyboard" },
+      { "title": "Kemet Skincare", "client": "Kemet", "type": "Packaging, art direction", "year": "2024", "blurb": "Egyptian botanicals, sold in Paris. We photographed the whole range in one afternoon and wrote the copy in two languages that both sound like a person.", "tags": ["Packaging", "Art direction", "Copy"], "img": "/photos/w2.jpg", "alt": "Minimal skincare packaging on a pale background" },
+      { "title": "Nile FC", "client": "Nile FC", "type": "Campaign, motion", "year": "2023", "blurb": "A season launch for a football club that had never once looked modern. A gradient crest, a motion system, and a stadium takeover that ran for six weeks.", "tags": ["Campaign", "Motion", "Social"], "img": "/photos/w3.jpg", "alt": "Abstract gradient artwork in purple and orange" },
+      { "title": "Masar Health", "client": "Masar", "type": "Digital product, identity", "year": "2022", "blurb": "A booking app used by people who are already anxious. We rewrote every screen in plain Arabic and English, then cut the flow from nine steps to four.", "tags": ["Product", "Identity", "UX writing"], "img": "/photos/w4.jpg", "alt": "Hand drawing on a tablet in a dark room" }
     ]
   },
-  "collection": {
-    "eyebrow": "Work",
-    "title": "Selected work from the studio",
-    "sub": "Sample projects. Figures shown are demo figures for this page.",
-    "searchLabel": "Search work",
-    "searchPlaceholder": "Search by client or project",
-    "filterLabel": "Filter by service",
-    "allLabel": "All",
-    "emptyTitle": "No work matches this search",
-    "emptyBody": "Try a different word or clear the filters to see every project.",
-    "clearFilters": "Clear filters",
-    "viewDetails": "View details",
-    "askAbout": "Ask about this project",
-    "sampleLabel": "Sample project",
+  "services": {
+    "label": "What we do",
+    "title": "Five things, done properly.",
     "items": [
-      {
-        "id": "c1",
-        "category": "Branding",
-        "icon": "sparkle",
-        "title": "Nile coffee roasters",
-        "location": "Cairo",
-        "meta1": "Brand identity",
-        "meta2": "Completed 2024",
-        "meta3": "6 weeks",
-        "price": "Identity and packaging",
-        "tag": "Branding",
-        "desc": "A full identity for a coffee roaster, from the name on the bag to the sign above the door.",
-        "image": "https://images.pexels.com/photos/39190477/pexels-photo-39190477/free-photo-of-creative-team-collaborating-on-color-palette.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "c2",
-        "category": "Web",
-        "icon": "compass",
-        "title": "Seeds bookstore online",
-        "location": "Alexandria",
-        "meta1": "Website and store",
-        "meta2": "Completed 2024",
-        "meta3": "10 weeks",
-        "price": "Design and build",
-        "tag": "Web",
-        "desc": "A bookstore website that feels like browsing the shelves, with an online store that sells every day.",
-        "image": "https://images.pexels.com/photos/7971531/pexels-photo-7971531.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "c3",
-        "category": "Strategy",
-        "icon": "users",
-        "title": "Harvest foods relaunch",
-        "location": "Cairo",
-        "meta1": "Strategy and campaign",
-        "meta2": "Completed 2023",
-        "meta3": "12 weeks",
-        "price": "Strategy and launch",
-        "tag": "Strategy",
-        "desc": "A relaunch for a foods brand, with a new story, a new shelf presence and a launch campaign.",
-        "image": "https://images.pexels.com/photos/7675029/pexels-photo-7675029.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "c4",
-        "category": "Branding",
-        "icon": "sparkle",
-        "title": "Atlas fitness clubs",
-        "location": "Giza",
-        "meta1": "Brand identity",
-        "meta2": "Completed 2023",
-        "meta3": "8 weeks",
-        "price": "Identity and signage",
-        "tag": "Branding",
-        "desc": "An identity for a fitness club group, built to work on a phone screen and on a building facade.",
-        "image": "https://images.pexels.com/photos/2582933/pexels-photo-2582933.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "c5",
-        "category": "Web",
-        "icon": "compass",
-        "title": "Dar legal platform",
-        "location": "Cairo",
-        "meta1": "Website and product",
-        "meta2": "In progress",
-        "meta3": "14 weeks",
-        "price": "Design and build",
-        "tag": "Web",
-        "desc": "A legal services platform that turns long forms into short, calm steps for clients.",
-        "image": "https://images.pexels.com/photos/16307279/pexels-photo-16307279/free-photo-of-pen-and-electronics-accessory.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "c6",
-        "category": "Strategy",
-        "icon": "users",
-        "title": "Sahara travel seasons",
-        "location": "Luxor",
-        "meta1": "Campaign",
-        "meta2": "Completed 2024",
-        "meta3": "9 weeks",
-        "price": "Campaign",
-        "tag": "Strategy",
-        "desc": "A seasonal campaign for a travel company, with stories from guides and a booking flow that stays simple.",
-        "image": "https://images.pexels.com/photos/4348298/pexels-photo-4348298.jpeg?cs=tinysrgb&dpr=1&w=500"
-      }
+      { "n": "01", "title": "Brand identity", "body": "Naming, logo, type, colour, tone of voice, and a guideline document your team will actually open. Delivered as a system, not a logo file." },
+      { "n": "02", "title": "Campaigns", "body": "One idea, executed across outdoor, social, film and print. We write the line and direct the shoot, so nothing gets lost between agencies." },
+      { "n": "03", "title": "Packaging", "body": "Structure, print, and the unglamorous parts: dielines, ink limits, and what actually happens on a shelf under bad supermarket light." },
+      { "n": "04", "title": "Digital product", "body": "Websites and app interfaces designed with engineers in the room. We hand over components, not screenshots." },
+      { "n": "05", "title": "Art direction", "body": "Photography and film direction, from a one-day product shoot to a two-week campaign. We brief the photographer and stand behind the monitor." }
     ]
   },
-  "people": {
-    "eyebrow": "The team",
-    "title": "The people behind the work",
-    "sub": "A small senior team. No handovers, no juniors learning on your project.",
-    "items": [
-      {
-        "icon": "sparkle",
-        "name": "Maya Riad",
-        "role": "Creative director",
-        "body": "Maya leads strategy and design, and has built brands for food, retail and travel for twelve years."
-      },
-      {
-        "icon": "pencil",
-        "name": "Adam Sherif",
-        "role": "Design lead",
-        "body": "Adam leads identity and web design, and keeps every screen simple enough to use at a glance."
-      },
-      {
-        "icon": "compass",
-        "name": "Sara Lotfy",
-        "role": "Strategy lead",
-        "body": "Sara runs discovery and research, and turns what customers say into a plan the team can build."
-      },
-      {
-        "icon": "users",
-        "name": "Omar Khaled",
-        "role": "Development lead",
-        "body": "Omar leads the developers and makes sure what we design ships fast, works on every phone and stays up."
-      }
+  "clients": {
+    "label": "Clients",
+    "title": "Some of the names.",
+    "note": "A partial list, in no particular order.",
+    "names": ["Zahra Coffee", "Kemet Skincare", "Nile FC", "Masar Health", "Cairo Bikes", "Souq Sabah", "Layla Films", "Aurum Hotels", "Nabta Farms", "Tahrir Books", "Rimal", "Studio 9"]
+  },
+  "studio": {
+    "label": "The studio",
+    "title": "Nine people who make the thing themselves.",
+    "body1": "Brightworks started in 2017 in a shared office above a bakery in Dokki. Nine of us now, in a converted flat in Maadi, with the printer in the kitchen because that is where the light is best.",
+    "body2": "There is no account layer. The person who presents the idea is the person who made it, and the person who will fix it on a Friday night if it comes to that.",
+    "cap": "The studio, Maadi.",
+    "img": "/photos/studio.jpg"
+  },
+  "team": {
+    "label": "People",
+    "title": "Who you will meet.",
+    "people": [
+      { "name": "Tarek Sabry", "role": "Founder, creative director", "bio": "Started as a copywriter, still writes the first line of every pitch. Has opinions about logos that he keeps mostly to himself.", "img": "/photos/t1.jpg" },
+      { "name": "Lina Shawky", "role": "Design director", "bio": "Runs identity and packaging. Can tell from across a room whether a file is set in the right weight.", "img": "/photos/t2.jpg" },
+      { "name": "Hesham Kamal", "role": "Digital lead", "bio": "Builds what we design. Sits in every review so the handover is a conversation, not a folder of screenshots.", "img": "/photos/t3.jpg" }
     ]
   },
   "proof": {
-    "eyebrow": "What clients say",
-    "title": "Teams who launched with us",
-    "sampleLabel": "Sample testimonial",
-    "items": [
-      {
-        "quote": "The new brand finally sounds like us. Customers mention the packaging by name, which never happened before.",
-        "name": "Hassan El Gendy",
-        "role": "Founder, Nile coffee roasters"
-      },
-      {
-        "quote": "We saw real pages every week. There were no big reveals and no surprises, just steady progress to launch.",
-        "name": "Nour Abdel Aziz",
-        "role": "Manager, Seeds bookstore"
-      },
-      {
-        "quote": "Sales from the website doubled in the first season after launch, and the site still feels like our shop.",
-        "name": "Mariam Fekry",
-        "role": "Marketing lead, Sahara travel"
-      }
-    ]
+    "label": "Client",
+    "quote": "They came back three times with something better than what we asked for, and never once made us feel stupid for the brief we wrote.",
+    "name": "Rana El-Sayed",
+    "role": "Marketing director, Zahra Coffee"
   },
-  "pricing": {
-    "eyebrow": "Packages",
-    "title": "Ways to work with us",
-    "sub": "Packages are a starting point. Every scope is agreed in writing before work starts.",
-    "note": "All figures are confirmed in writing before work starts. A first working session is free.",
-    "plans": [
-      {
-        "name": "Brand sprint",
-        "price": "{{sprint price}}",
-        "per": "Per sprint, fixed",
-        "cta": "Book a brand sprint",
-        "featured": false,
-        "features": [
-          "Strategy session and positioning",
-          "Logo, colours and type",
-          "A launch kit for social and print"
-        ]
-      },
-      {
-        "name": "Website build",
-        "price": "{{website price}}",
-        "per": "Per website, fixed",
-        "cta": "Discuss a website",
-        "featured": true,
-        "features": [
-          "Design and build in one team",
-          "Content and photography direction",
-          "Launch, training and first month fixes"
-        ]
-      },
-      {
-        "name": "Ongoing partner",
-        "price": "{{retainer price}}",
-        "per": "Per month",
-        "cta": "Talk about a partnership",
-        "featured": false,
-        "features": [
-          "A senior team every month",
-          "Design, web and campaign work",
-          "A monthly plan and a weekly note"
-        ]
-      }
-    ]
-  },
-  "faq": {
-    "eyebrow": "Questions",
-    "title": "Questions teams ask before we start",
-    "items": [
-      {
-        "q": "How long does a brand sprint take?",
-        "a": "A brand sprint takes four to six weeks, from the first working session to the launch kit."
-      },
-      {
-        "q": "Do you work with startups or only big companies?",
-        "a": "Both. Most of our clients are small and growing teams, and a few are large companies."
-      },
-      {
-        "q": "Who owns the work when we finish?",
-        "a": "You do. All files, designs and code are handed over at launch, with a short training session."
-      },
-      {
-        "q": "Can you redesign our current website?",
-        "a": "Yes. We start by studying how people use the current site, then keep what works and rebuild the rest."
-      },
-      {
-        "q": "How do we start?",
-        "a": "Send a note through the form below. We reply within two working days and book a free ninety minute working session."
-      },
-      {
-        "q": "What if we need changes after launch?",
-        "a": "The first month of fixes is included in every website build. After that, we agree a small monthly plan or help as needed."
-      }
-    ]
-  },
-  "form": {
-    "eyebrow": "Start a project",
-    "title": "Tell us about your project",
-    "sub": "A short note is enough. We will reply within two working days and book a free working session.",
-    "name": "Full name",
-    "namePh": "Your full name",
+  "contact": {
+    "label": "Contact",
+    "title": "Tell us what you are launching.",
+    "body": "A few sentences about the company, the timeline and the budget range is enough to start. We reply within two working days, and we say no quickly when it is a no.",
+    "name": "Your name",
     "email": "Email",
-    "emailPh": "name@example.com",
-    "phone": "Phone",
-    "phonePh": "+20 100 000 0000",
-    "type": "Project type",
-    "typePlaceholder": "Choose one",
-    "typeOptions": [
-      "Branding",
-      "Website",
-      "Strategy and campaign",
-      "Ongoing design"
-    ],
-    "message": "Tell us about the project",
-    "messagePh": "What you need, when you need it",
-    "submit": "Send my project note",
-    "successTitle": "Note received",
-    "successBody": "Thank you. We will reply within two working days.",
-    "sendAnother": "Send another note",
-    "errors": {
-      "required": "This field is required",
-      "email": "Enter an email address in the format name@example.com",
-      "phone": "Enter a phone number with at least 7 digits"
-    },
-    "savedNote": "Requests saved in this browser: {{count}}"
-  },
-  "finalCta": {
-    "title": "Have a brand or a website that needs work?",
-    "sub": "Book a free working session. You will leave with a clear plan, whether we work together or not.",
-    "cta": "Start a project"
+    "company": "Company",
+    "need": "What you need",
+    "needs": ["Brand identity", "Campaign", "Packaging", "Website or app", "Something else"],
+    "message": "The project",
+    "placeholder": "What you are launching, when, and roughly what you have to spend.",
+    "submit": "Send it over",
+    "note": "Straight to the studio. No forms go to a sales team.",
+    "successTitle": "Got it.",
+    "successBody": "Tarek or Lina will reply within two working days.",
+    "again": "Send another",
+    "info": [
+      { "k": "Studio", "v": "27 Sharia 9, Maadi, Cairo" },
+      { "k": "Email", "v": "hello@brightworks.studio" },
+      { "k": "Telephone", "v": "+20 2 2358 7712" },
+      { "k": "Hours", "v": "Sunday — Thursday, 10:00 — 19:00" }
+    ]
   },
   "footer": {
-    "about": "Brightworks is a Cairo creative agency for branding, design, development and strategy.",
-    "columns": [
-      {
-        "title": "Explore",
-        "links": [
-          {
-            "label": "Work",
-            "href": "collection"
-          },
-          {
-            "label": "Why us",
-            "href": "benefits"
-          },
-          {
-            "label": "How it works",
-            "href": "how"
-          },
-          {
-            "label": "Questions",
-            "href": "faq"
-          }
-        ]
-      },
-      {
-        "title": "Studio",
-        "links": [
-          {
-            "label": "Team",
-            "href": "people"
-          },
-          {
-            "label": "Packages",
-            "href": "pricing"
-          },
-          {
-            "label": "Contact",
-            "href": "contact"
-          },
-          {
-            "label": "Start a project",
-            "href": "contact"
-          }
-        ]
-      }
-    ],
-    "legalTitle": "Legal",
-    "privacy": "Privacy policy",
-    "terms": "Terms of service",
-    "privacyTitle": "Privacy policy",
-    "privacyBody": "We use the details you share only to answer your note. We do not sell your details. You can ask us to delete them at any time.",
-    "termsTitle": "Terms of service",
-    "termsBody": "Projects on this page are samples for demonstration. Fees and timelines are confirmed in writing before any work starts.",
+    "tag": "Brand, campaigns and digital. Cairo, since 2017.",
+    "nav": "Sections",
+    "contact": "Studio",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
     "rights": "© 2026 Brightworks Studio. All rights reserved.",
-    "backTop": "Back to top"
+    "note": "A demonstration site. Brightworks is not a real agency; the projects, clients, people and numbers are invented, and the photographs are stock."
   },
   "cookie": {
-    "text": "We use a small cookie to remember your language choice and your saved requests.",
-    "accept": "Accept",
-    "decline": "Decline"
+    "text": "This site keeps one preference on your device: the language you chose. Nothing else, nothing shared.",
+    "accept": "Fine",
+    "more": "Privacy"
   },
-  "notFound": {
-    "title": "This page does not exist",
-    "body": "The link you followed may be out of date. Go back to the home page and start again.",
-    "back": "Back to home"
-  },
-  "misc": {
-    "skip": "Skip to content",
-    "close": "Close"
+  "legal": {
+    "close": "Close",
+    "privacy": {
+      "title": "Privacy",
+      "body": [
+        "This is a demonstration website. The enquiry form sends nothing anywhere: it checks your input in the browser and shows a confirmation.",
+        "Two values are stored in your browser's local storage: the language you selected, and whether you dismissed the notice at the bottom of the page. They never leave your device.",
+        "No analytics, advertising or third-party tracking scripts are loaded. The only external request is to Google Fonts for the typefaces.",
+        "If this were a real agency, enquiries would be kept while the project conversation continued and deleted on request."
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "body": [
+        "The projects, clients, people, prices and statistics on this site are invented for demonstration. Nothing here is an offer, a quotation or professional advice.",
+        "Photographs are licensed stock images and do not show the work described.",
+        "The text, layout and code may be reused for demonstration. The Brightworks name is fictional."
+      ]
+    }
   }
 }
