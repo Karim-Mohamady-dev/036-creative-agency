@@ -161,10 +161,10 @@ export default function App() {
           </div>
           <div className="mt-10 grid gap-x-8 gap-y-14 md:grid-cols-2">
             {t.work.items.map((p, i) => (
-              <Reveal key={p.title} delay={(i % 2) * 80} className={`group ${i === 0 ? 'md:col-span-2' : ''}`}>
+              <Reveal key={p.title} delay={(i % 2) * 80} className={`group ${i === 0 || i === t.work.items.length - 1 ? 'md:col-span-2' : ''}`}>
                 <figure>
                   <div className="overflow-hidden bg-panel">
-                    <img src={p.img} alt={p.alt} loading="lazy" className={`photo h-full w-full object-cover ${i === 0 ? 'aspect-[16/9] md:aspect-[2.6/1]' : 'aspect-[4/3]'}`} />
+                    <img src={p.img} alt={p.alt} loading="lazy" className={`photo h-full w-full object-cover ${i === 0 || i === t.work.items.length - 1 ? 'aspect-[16/9] md:aspect-[2.6/1]' : 'aspect-[4/3]'}`} />
                   </div>
                   <figcaption className="mt-5">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
